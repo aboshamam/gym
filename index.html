@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حَديد — جيم الحي | نموذج تصميم</title>
+<meta name="description" content="نموذج تصميم لموقع جيم في الحي. أسماء وأرقام وعناوين وصور خيالية.">
+<meta name="theme-color" content="#0b0c0d">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:image" content="https://aboshamam.github.io/gym/assets/hero.jpg">
+<meta property="og:title" content="حَديد — جيم الحي">
+<meta property="og:description" content="نموذج تصميم لموقع جيم في الحي. أسماء وأرقام وعناوين وصور خيالية.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/ibmplexsansarabic-600-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* حَديد — neighbourhood gym. Black ground, heavy sans at scale, one hot accent. */
+
+@font-face {
+    font-family: 'Plex Arabic';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('assets/fonts/ibmplexsansarabic-400-arabic.woff2') format('woff2');
+    unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+@font-face {
+    font-family: 'Plex Arabic';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('assets/fonts/ibmplexsansarabic-400-latin.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: 'Plex Arabic';
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url('assets/fonts/ibmplexsansarabic-600-arabic.woff2') format('woff2');
+    unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+@font-face {
+    font-family: 'Plex Arabic';
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url('assets/fonts/ibmplexsansarabic-600-latin.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+    --black: #0b0c0d;
+    --black-2: #131517;
+    --bone: #f1efe9;
+    --grey: #9a9d9f;
+    --line: rgba(241, 239, 233, 0.16);
+    --hot: #e8461e;
+    --display: 'Plex Arabic', 'Segoe UI', sans-serif;
+    --text: 'Plex Arabic', 'Segoe UI', sans-serif;
+    --pad: 20px;
+}
+
+@media (min-width: 768px) { :root { --pad: 5vw; } }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+    margin: 0;
+    overflow-x: hidden;
+    background: var(--black);
+    color: var(--bone);
+    font-family: var(--text);
+    font-size: 16px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+}
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+h1, h2, h3 { margin: 0; font-family: var(--display); font-weight: 600; line-height: 1.1; letter-spacing: -0.01em; }
+p { margin: 0; }
+ol, ul, dl { margin: 0; padding: 0; list-style: none; }
+.shell { width: 100%; max-width: 1360px; margin-inline: auto; padding-inline: var(--pad); }
+.narrow { max-width: 900px; }
+
+/* ---------- sample notice ---------- */
+.sample-bar {
+    margin: 0;
+    padding: 9px var(--pad);
+    background: var(--bone);
+    color: #1b1d1f;
+    font-size: 10.5px;
+    font-weight: 600;
+    line-height: 1.5;
+    text-align: center;
+    letter-spacing: 0.06em;
+}
+html[lang='en'] .sample-bar { letter-spacing: 0.16em; text-transform: uppercase; }
+
+/* ---------- header ---------- */
+.top { border-bottom: 1px solid var(--line); }
+.top-in { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; padding-block: 15px; }
+.brand { display: flex; align-items: baseline; gap: 12px; text-decoration: none; }
+.brand-name { font-family: var(--display); font-size: 26px; font-weight: 600; line-height: 1; letter-spacing: -0.02em; }
+.brand-line { font-size: 11px; color: var(--grey); }
+.nav { display: none; gap: 22px; font-size: 13px; }
+.nav a { text-decoration: none; color: rgba(241, 239, 233, 0.7); }
+.nav a:hover { color: var(--bone); }
+.top-end { display: flex; align-items: center; gap: 10px; margin-inline-start: auto; }
+.lang { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 2px; }
+.lang button {
+    min-width: 32px;
+    padding: 3px 7px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    font-size: 11.5px;
+    font-weight: 600;
+    cursor: pointer;
+    color: rgba(241, 239, 233, 0.6);
+}
+.lang button[aria-pressed='true'] { background: var(--bone); color: var(--black); }
+
+/* ---------- buttons ---------- */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 24px;
+    border: 1px solid transparent;
+    border-radius: 0;
+    font-family: var(--text);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color .2s ease, color .2s ease, border-color .2s ease;
+}
+.btn-sm { padding: 9px 16px; font-size: 12.5px; }
+.btn-hot { background: var(--hot); color: #fff; }
+.btn-hot:hover { background: #ff5a2c; }
+.btn-line { border-color: rgba(241, 239, 233, 0.44); color: var(--bone); }
+.btn-line:hover { border-color: var(--bone); }
+.btn-bone { background: var(--bone); color: var(--black); }
+.btn-bone:hover { background: #fff; }
+
+/* ---------- hero ---------- */
+.hero { position: relative; overflow: hidden; background: var(--black); }
+.hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%; }
+.hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(6, 7, 8, 0.97) 0%, rgba(6, 7, 8, 0.76) 44%, rgba(6, 7, 8, 0.3) 100%);
+}
+.hero-in {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    min-height: clamp(520px, 86vh, 840px);
+    padding-block: 60px 44px;
+}
+.hero-label { margin-bottom: 16px; font-size: 11.5px; font-weight: 600; letter-spacing: 0.1em; color: var(--hot); }
+.hero h1 { font-size: clamp(40px, min(8.6vw, 12.5vh), 112px); line-height: 1.06; max-width: 18ch; }
+.hero h1 span { display: block; }
+.hero-lede { margin-top: 22px; max-width: 33em; font-size: 15.5px; line-height: 1.85; color: rgba(241, 239, 233, 0.78); }
+.hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+
+/* ---------- strip ---------- */
+.strip { border-block: 1px solid var(--line); background: var(--black-2); }
+.strip-in { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.strip-item { padding: 20px 14px; border-inline-start: 1px solid var(--line); }
+.strip-item:first-child { border-inline-start: 0; padding-inline-start: 0; }
+.strip-item b { display: block; font-family: var(--display); font-size: clamp(17px, 2.6vw, 26px); font-weight: 600; line-height: 1.2; letter-spacing: -0.01em; }
+.strip-item span { display: block; margin-top: 6px; font-size: 11px; color: var(--grey); }
+
+/* ---------- bands ---------- */
+.band { padding-block: clamp(56px, 9vw, 124px); }
+.band-2 { background: var(--black-2); border-block: 1px solid var(--line); }
+.label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    color: var(--hot);
+}
+.label::before { content: ''; width: 26px; height: 1px; background: var(--hot); }
+h2 { font-size: clamp(28px, 4.4vw, 54px); }
+.sub { margin-top: 18px; max-width: 42em; font-size: 15px; line-height: 1.85; color: rgba(241, 239, 233, 0.62); }
+
+/* ---------- timetable ---------- */
+.tt { margin-top: clamp(28px, 4vw, 48px); border-top: 1px solid var(--line); }
+.tt-row { display: grid; grid-template-columns: 1fr; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tt-day { font-family: var(--display); font-size: 17px; font-weight: 600; }
+.tt-slots { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.tt-slot { font-size: 13px; color: rgba(241, 239, 233, 0.72); }
+.tt-slot b { font-weight: 600; color: var(--bone); }
+.tt-slot i { font-style: normal; color: var(--grey); margin-inline-end: 6px; font-variant-numeric: tabular-nums; }
+.tt-row-off .tt-day { color: var(--grey); }
+.tt-row-off .tt-slots { color: var(--grey); font-size: 13px; }
+
+/* ---------- bleed ---------- */
+.bleed { margin: 0; }
+.bleed img { width: 100%; aspect-ratio: 4 / 3; max-height: 84vh; object-fit: cover; }
+.bleed figcaption { padding: 12px var(--pad) 0; font-size: 11px; color: var(--grey); }
+
+/* ---------- plans ---------- */
+.plans { display: grid; gap: 0; margin-top: clamp(28px, 4vw, 48px); border-top: 1px solid var(--line); }
+.plan { padding: 24px 0; border-bottom: 1px solid var(--line); }
+.plan h3 { font-size: 20px; }
+.plan-price { margin-top: 10px; font-family: var(--display); font-size: clamp(34px, 5vw, 46px); font-weight: 600; line-height: 1; letter-spacing: -0.02em; }
+.plan-price i { font-style: normal; font-size: 13px; font-weight: 400; color: var(--grey); letter-spacing: 0; }
+.plan p { margin-top: 12px; font-size: 13.5px; line-height: 1.8; color: rgba(241, 239, 233, 0.62); }
+.plan-note { margin-top: 8px; font-size: 11.5px; color: var(--hot); }
+
+/* ---------- coaches ---------- */
+.coaches { display: grid; gap: 0; margin-top: clamp(28px, 4vw, 48px); border-top: 1px solid var(--line); }
+.coach { padding: 22px 0; border-bottom: 1px solid var(--line); }
+.coach h3 { font-size: 21px; }
+.coach-role { margin-top: 6px; font-size: 12.5px; font-weight: 600; color: var(--hot); }
+.coach-cred { margin-top: 8px; font-size: 13px; line-height: 1.75; color: rgba(241, 239, 233, 0.6); }
+
+/* ---------- join ---------- */
+.join-in { display: grid; gap: 40px; }
+.hours { margin: 26px 0 20px; }
+.hours div { display: flex; justify-content: space-between; gap: 16px; padding: 11px 0; border-bottom: 1px solid var(--line); }
+.hours dt { margin: 0; font-size: 13px; color: rgba(241, 239, 233, 0.6); }
+.hours dd { margin: 0; font-size: 13px; font-weight: 600; }
+.phone { margin-top: 22px; }
+.phone a {
+    font-family: var(--text);
+    font-size: clamp(25px, 3.2vw, 34px);
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--bone);
+    letter-spacing: 0.02em;
+    font-variant-numeric: lining-nums tabular-nums;
+}
+.note { margin-top: 12px; font-size: 12.5px; line-height: 1.8; color: rgba(241, 239, 233, 0.55); }
+
+.form { background: var(--bone); color: var(--black); padding: 26px 22px; }
+.form-title { font-family: var(--display); font-size: 22px; font-weight: 600; }
+.field { display: block; margin-top: 18px; }
+.field > span { display: block; margin-bottom: 4px; font-size: 11px; letter-spacing: 0.06em; color: #6b6f72; }
+.field input, .field select {
+    width: 100%;
+    padding: 9px 0;
+    border: 0;
+    border-bottom: 1px solid rgba(11, 12, 13, 0.3);
+    border-radius: 0;
+    background: transparent;
+    color: var(--black);
+    font-family: var(--text);
+    font-size: 15px;
+    appearance: none;
+}
+.field select { padding-inline-end: 18px; }
+.field input, .field select { direction: rtl; text-align: right; }
+html[lang='en'] .field input, html[lang='en'] .field select { direction: ltr; text-align: left; }
+.field input[type="tel"] { direction: ltr; text-align: right; }
+html[lang='en'] .field input[type="tel"] { text-align: left; }
+.field input::placeholder { color: rgba(11, 12, 13, 0.34); text-align: right; }
+html[lang='en'] .field input::placeholder { text-align: left; }
+.field input:focus, .field select:focus { outline: none; border-bottom-color: var(--black); }
+.field select option { background: var(--bone); color: var(--black); }
+.form-btn { width: 100%; margin-top: 24px; }
+.form-note {
+    margin-top: 14px;
+    padding: 12px 14px;
+    border-inline-start: 2px solid var(--hot);
+    background: rgba(11, 12, 13, 0.06);
+    font-size: 12.5px;
+    line-height: 1.7;
+    color: rgba(11, 12, 13, 0.76);
+}
+
+/* ---------- questions ---------- */
+.faq { margin-top: clamp(26px, 4vw, 42px); border-top: 1px solid var(--line); }
+.q { border-bottom: 1px solid var(--line); }
+.q summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    padding: 18px 0;
+    font-size: 15.5px;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+}
+.q summary::-webkit-details-marker { display: none; }
+.q summary::after { content: '+'; font-size: 22px; font-weight: 400; color: var(--hot); }
+.q[open] summary::after { content: '−'; }
+.q p { padding-bottom: 20px; max-width: 46em; font-size: 14px; line-height: 1.9; color: rgba(241, 239, 233, 0.62); }
+
+/* ---------- closing ---------- */
+.closing { background: var(--hot); color: #fff; padding-block: clamp(46px, 7vw, 84px); }
+.closing-in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; }
+.closing h2 { font-size: clamp(26px, 4.2vw, 50px); color: #fff; }
+.closing .btn-bone { background: #fff; color: var(--hot); }
+.closing .btn-bone:hover { background: var(--black); color: #fff; }
+
+/* ---------- footer ---------- */
+.foot { padding-block: 28px 36px; border-top: 1px solid var(--line); }
+.foot-in { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; }
+.foot-brand { font-family: var(--display); font-size: 21px; font-weight: 600; }
+.foot-note { margin-top: 8px; font-size: 10.5px; line-height: 1.7; color: rgba(241, 239, 233, 0.42); }
+.foot-end { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+
+/* ---------- motion ---------- */
+.reveal { opacity: 0; transform: translateY(16px); transition: opacity .55s cubic-bezier(.2, .6, .2, 1), transform .55s cubic-bezier(.2, .6, .2, 1); }
+.reveal.in { opacity: 1; transform: none; }
+
+/* ---------- wider ---------- */
+@media (max-width: 619px) {
+    .hero-cta { flex-direction: column; align-items: stretch; }
+    .hero-cta .btn { width: 100%; }
+    .strip-in { grid-template-columns: 1fr; }
+    .strip-item { border-inline-start: 0; border-top: 1px solid var(--line); padding-inline: 0; }
+    .strip-item:first-child { border-top: 0; }
+}
+
+@media (max-width: 479px) {
+    .top .btn-sm { display: none; }
+    .brand-line { display: none; }
+}
+
+@media (min-width: 620px) {
+    .nav { display: flex; }
+    .tt-row { grid-template-columns: 130px minmax(0, 1fr); align-items: baseline; gap: 20px; }
+    .tt-slots { justify-content: flex-start; }
+}
+
+@media (min-width: 860px) {
+    .hero-in { padding-block: 96px 60px; }
+    .hero-lede { font-size: 17px; }
+    .plans { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 0; }
+    .plan { padding: 26px 26px 26px 0; border-bottom: 0; border-inline-end: 1px solid var(--line); }
+    .plan:last-child { border-inline-end: 0; }
+    .coaches { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 40px; }
+    .join-in { grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr); gap: 64px; align-items: start; }
+    .form { padding: 32px 28px; }
+    .bleed img { aspect-ratio: 21 / 9; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .reveal { opacity: 1; transform: none; transition: none; }
+}
+</style>
+</head>
+<body>
+
+<p class="sample-bar" data-en="Design sample · fictional names, numbers and images">نموذج تصميم · أسماء وأرقام وعناوين وصور خيالية</p>
+
+<header class="top" id="top">
+  <div class="shell top-in">
+    <a class="brand" href="#top">
+      <span class="brand-name">حَديد</span>
+      <span class="brand-line" data-en="Neighbourhood gym · Maadi">جيم الحي · المعادي</span>
+    </a>
+    <nav class="nav" aria-label="أقسام الصفحة">
+      <a href="#classes" data-en="Classes">الحصص</a>
+      <a href="#plans" data-en="Prices">الأسعار</a>
+      <a href="#coaches" data-en="Coaches">المدربين</a>
+      <a href="#join" data-en="Join">اشترك</a>
+    </nav>
+    <div class="top-end">
+      <div class="lang" role="group" aria-label="اللغة">
+        <button type="button" data-lang="ar" aria-pressed="true">ع</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn btn-sm btn-hot" href="#join" data-en="First session free">أول تمرين مجاني</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <img class="hero-img" src="assets/hero.jpg" width="2000" height="1328" alt="أرضية جيم وبار حديد" data-en-alt="A gym floor with a barbell">
+    <div class="shell hero-in">
+      <p class="hero-label" data-en="Neighbourhood gym · Maadi">جيم الحي · المعادي</p>
+      <h1><span data-en="One hour,">ساعة،</span><span data-en="three times a week.">تلات مرات في الأسبوع.</span></h1>
+      <p class="hero-lede" data-en="No annual contract and no sign-up fee. 450 EGP a month, classes included, and a coach walks you through the machines for the first week.">من غير تعاقد سنوي ومن غير رسوم تسجيل. 450 ج.م في الشهر، والحصص داخلة، والمدرب بيمشي معاك أول أسبوع لحد ما تعرف الأجهزة.</p>
+      <div class="hero-cta">
+        <a class="btn btn-hot" href="#join" data-en="Join">اشترك</a>
+        <a class="btn btn-line" href="#classes" data-en="Classes and prices">الحصص والأسعار</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="strip">
+    <div class="shell strip-in">
+      <div class="strip-item"><b>450 <i style="font-style:normal;font-size:12px;font-weight:400">ج.م</i></b><span data-en="a month, everything in">في الشهر، والكل داخل</span></div>
+      <div class="strip-item"><b>6 ص – 12 ص</b><span data-en="seven days a week">سبعة أيام في الأسبوع</span></div>
+      <div class="strip-item"><b>22</b><span data-en="classes a week">حصة في الأسبوع</span></div>
+    </div>
+  </section>
+
+  <section class="band" id="classes">
+    <div class="shell">
+      <p class="label" data-en="Timetable">الجدول</p>
+      <h2 data-en="Twenty-two classes a week, and the gym is open all day">22 حصة في الأسبوع، والجيم مفتوح طول اليوم</h2>
+      <p class="sub" data-en="Classes are included in the monthly price, and you book a place by message the day before. Six people at most in a class.">الحصص داخلة في سعر الشهر، وبتحجز مكانك برسالة قبلها بيوم. أقصى عدد في الحصة ستة.</p>
+
+      <div class="tt">
+        <div class="tt-row">
+          <p class="tt-day" data-en="Saturday">السبت</p>
+          <div class="tt-slots">
+            <span class="tt-slot"><i>7:00 ص</i><b data-en="Open gym">جيم مفتوح</b></span>
+            <span class="tt-slot"><i>6:00 م</i><b data-en="Boxing">بوكس</b></span>
+            <span class="tt-slot"><i>8:00 م</i><b data-en="Cardio">كارديو</b></span>
+          </div>
+        </div>
+        <div class="tt-row">
+          <p class="tt-day" data-en="Sunday">الأحد</p>
+          <div class="tt-slots">
+            <span class="tt-slot"><i>7:00 ص</i><b data-en="Yoga">يوجا</b></span>
+            <span class="tt-slot"><i>6:00 م</i><b data-en="Weights">حديد</b></span>
+            <span class="tt-slot"><i>8:00 م</i><b data-en="HIIT">هيت</b></span>
+          </div>
+        </div>
+        <div class="tt-row">
+          <p class="tt-day" data-en="Monday">الاتنين</p>
+          <div class="tt-slots">
+            <span class="tt-slot"><i>7:00 ص</i><b data-en="Open gym">جيم مفتوح</b></span>
+            <span class="tt-slot"><i>6:00 م</i><b data-en="Boxing">بوكس</b></span>
+            <span class="tt-slot"><i>8:00 م</i><b data-en="Cardio">كارديو</b></span>
+          </div>
+        </div>
+        <div class="tt-row">
+          <p class="tt-day" data-en="Tuesday">التلات</p>
+          <div class="tt-slots">
+            <span class="tt-slot"><i>7:00 ص</i><b data-en="Yoga">يوجا</b></span>
+            <span class="tt-slot"><i>6:00 م</i><b data-en="Weights">حديد</b></span>
+            <span class="tt-slot"><i>8:00 م</i><b data-en="HIIT">هيت</b></span>
+          </div>
+        </div>
+        <div class="tt-row">
+          <p class="tt-day" data-en="Wednesday">الأربع</p>
+          <div class="tt-slots">
+            <span class="tt-slot"><i>7:00 ص</i><b data-en="Open gym">جيم مفتوح</b></span>
+            <span class="tt-slot"><i>6:00 م</i><b data-en="Boxing">بوكس</b></span>
+            <span class="tt-slot"><i>8:00 م</i><b data-en="Cardio">كارديو</b></span>
+          </div>
+        </div>
+        <div class="tt-row">
+          <p class="tt-day" data-en="Thursday">الخميس</p>
+          <div class="tt-slots">
+            <span class="tt-slot"><i>7:00 ص</i><b data-en="Yoga">يوجا</b></span>
+            <span class="tt-slot"><i>6:00 م</i><b data-en="Weights">حديد</b></span>
+          </div>
+        </div>
+        <div class="tt-row">
+          <p class="tt-day" data-en="Friday">الجمعة</p>
+          <div class="tt-slots">
+            <span class="tt-slot"><i>2:00 م</i><b data-en="Open gym">جيم مفتوح</b></span>
+            <span class="tt-slot"><i>8:00 م</i><b data-en="Yoga">يوجا</b></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <figure class="bleed">
+    <img src="assets/class.jpg" width="2000" height="1335" alt="حصة في الاستوديو" data-en-alt="A class in the studio">
+    <figcaption data-en="A class in the studio. Illustrative image.">حصة في الاستوديو. صورة توضيحية.</figcaption>
+  </figure>
+
+  <section class="band band-2" id="plans">
+    <div class="shell">
+      <p class="label" data-en="Prices">الأسعار</p>
+      <h2 data-en="Three ways to pay, and the price is the price">تلات طرق للدفع، والسعر هو السعر</h2>
+      <p class="sub" data-en="No sign-up fee, no card kept on file, and no price that changes when you walk in. Freeze a plan when you travel and it waits for you.">مفيش رسوم تسجيل، ومفيش كارت محفوظ، ومفيش سعر بيتغير لما تدخل. جمّد الاشتراك لما تسافر وبيستناك.</p>
+
+      <div class="plans">
+        <article class="plan">
+          <h3 data-en="Monthly">شهري</h3>
+          <p class="plan-price">450 <i data-en="EGP / month">ج.م / شهر</i></p>
+          <p data-en="The whole gym, every class, and the first week with a coach.">الجيم كله، وكل الحصص، وأول أسبوع مع مدرب.</p>
+          <p class="plan-note" data-en="Renews month by month">بيتجدد شهر بشهر</p>
+        </article>
+        <article class="plan">
+          <h3 data-en="Three months">3 شهور</h3>
+          <p class="plan-price">1,200 <i data-en="EGP / 3 months">ج.م / 3 شهور</i></p>
+          <p data-en="Everything in the monthly plan, plus two weeks of freeze.">كل اللي في الشهري، وزائد أسبوعين تجميد.</p>
+          <p class="plan-note" data-en="Saves 150 EGP">بتوفر 150 ج.م</p>
+        </article>
+        <article class="plan">
+          <h3 data-en="A year">سنة</h3>
+          <p class="plan-price">4,000 <i data-en="EGP / year">ج.م / سنة</i></p>
+          <p data-en="Everything in the three-month plan, a month of freeze, and a written training programme.">كل اللي في التلات شهور، وشهر تجميد، وبرنامج تدريب مكتوب.</p>
+          <p class="plan-note" data-en="Saves 1,400 EGP">بتوفر 1,400 ج.م</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="coaches">
+    <div class="shell">
+      <p class="label" data-en="Coaches">المدربين</p>
+      <h2 data-en="Three coaches, and you know which one is on the floor">تلات مدربين، وبتعرف مين موجود في الصالة</h2>
+      <div class="coaches">
+        <article class="coach">
+          <h3 data-en="Mahmoud Sayed">محمود سيد</h3>
+          <p class="coach-role" data-en="Weights and strength">حديد وقوة</p>
+          <p class="coach-cred" data-en="12 years coaching · certified strength coach">12 سنة تدريب · معتمد في تدريب القوة</p>
+        </article>
+        <article class="coach">
+          <h3 data-en="Sara Fouad">سارة فؤاد</h3>
+          <p class="coach-role" data-en="Cardio and mobility">كارديو وإطالة</p>
+          <p class="coach-cred" data-en="7 years · sports injury course">7 سنين · كورس إصابات رياضية</p>
+        </article>
+        <article class="coach">
+          <h3 data-en="Omar Nabil">عمر نبيل</h3>
+          <p class="coach-role" data-en="Boxing">بوكس</p>
+          <p class="coach-cred" data-en="9 years · national champion 2019">9 سنين · بطل جمهورية 2019</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-2" id="join">
+    <div class="shell join-in">
+      <div>
+        <p class="label" data-en="Join">اشترك</p>
+        <h2 data-en="7 El-Fallah Street, Maadi">7 شارع الفلاح، المعادي</h2>
+        <p class="sub" data-en="Two minutes from the metro, on the ground floor with a wide door. Parking for bikes at the entrance.">دقيقتين من المترو، في الدور الأرضي وباب واسع. مكان للعجل عند الباب.</p>
+        <dl class="hours">
+          <div><dt data-en="Saturday to Thursday">السبت إلى الخميس</dt><dd data-en="6:00 am to 12:00 am">من 6:00 ص إلى 12:00 ص</dd></div>
+          <div><dt data-en="Friday">الجمعة</dt><dd data-en="2:00 pm to 10:00 pm">من 2:00 م إلى 10:00 م</dd></div>
+        </dl>
+        <p class="phone"><a href="tel:01220000000"><span dir="ltr" style="unicode-bidi:isolate">0122 000 0000</span></a></p>
+        <p class="note" data-en="The first session is free. Come in a t-shirt and shorts, and bring a towel; we have the rest.">أول تمرين مجاني. تعالى بتيشيرت وشورت، وهات فوطة، والباقي عندنا.</p>
+      </div>
+
+      <form class="form" id="join-form" novalidate>
+        <p class="form-title" data-en="Start with a free session">ابدأ بتمرين مجاني</p>
+        <label class="field">
+          <span data-en="Name">الاسم</span>
+          <input type="text" name="name" autocomplete="name" placeholder="الاسم بالكامل" data-en-placeholder="Full name">
+        </label>
+        <label class="field">
+          <span data-en="Mobile number">رقم الموبايل</span>
+          <input type="tel" name="phone" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx" data-en-placeholder="01xxxxxxxxx">
+        </label>
+        <label class="field">
+          <span data-en="The plan">الخطة</span>
+          <select name="plan">
+            <option data-en="Free first session">تمرين مجاني</option>
+            <option data-en="Monthly — 450">شهري — 450</option>
+            <option data-en="Three months — 1,200">3 شهور — 1,200</option>
+            <option data-en="A year — 4,000">سنة — 4,000</option>
+          </select>
+        </label>
+        <label class="field">
+          <span data-en="First day">أول يوم</span>
+          <select name="day">
+            <option data-en="Any day">أي يوم</option>
+            <option data-en="Saturday">السبت</option>
+            <option data-en="Sunday">الأحد</option>
+            <option data-en="Monday">الاتنين</option>
+            <option data-en="Tuesday">التلات</option>
+            <option data-en="Wednesday">الأربع</option>
+            <option data-en="Thursday">الخميس</option>
+          </select>
+        </label>
+        <button class="btn btn-hot form-btn" type="submit" data-en="Send">ابعت</button>
+        <p class="form-note" id="form-note" role="status" hidden
+           data-en="Design sample: this form is not connected to anything, so nothing was sent and no data was saved.">نموذج تصميم: الفورم مش مربوط بأي نظام، فالطلب مبيتبعتش ولا بيتسجل أي بيانات.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="band" id="questions">
+    <div class="shell narrow">
+      <p class="label" data-en="Questions">أسئلة</p>
+      <h2 data-en="What people ask at the door">اللي بيتسأل عند الباب</h2>
+      <div class="faq">
+        <details class="q">
+          <summary><span data-en="Do I have to sign a contract?">لازم أوقع تعاقد؟</span></summary>
+          <p data-en="No. The monthly plan renews month by month and you can stop it at the end of any month. Nothing is taken from a card.">لأ. الشهري بيتجدد شهر بشهر، وتقدر توقفه في آخر أي شهر. مفيش أي حاجة بتتخصم من كارت.</p>
+        </details>
+        <details class="q">
+          <summary><span data-en="Are there showers?">فيه دش؟</span></summary>
+          <p data-en="Four showers, changing rooms and lockers. Bring a padlock or leave your bag at the desk.">4 دشات، وغرف تغيير، وخزائن. هات قفل، أو سيب الشنطة عند الاستقبال.</p>
+        </details>
+        <details class="q">
+          <summary><span data-en="Is a coach included?">المدرب داخل في السعر؟</span></summary>
+          <p data-en="The first week with a coach is included, and he writes you a programme. After that, one session a month is included to correct the programme; extra sessions are 150 EGP.">أول أسبوع مع مدرب داخل في السعر، وبيكتبلك برنامج. بعد كده في جلسة كل شهر لتصحيح البرنامج، والجلسة الزيادة بـ150 ج.م.</p>
+        </details>
+        <details class="q">
+          <summary><span data-en="Can I freeze the plan?">ينفع أجمّد الاشتراك؟</span></summary>
+          <p data-en="Yes, when you travel or get sick. Two weeks on the three-month plan, a month on the yearly one, and the days are added at the end.">أيوه، لما تسافر أو تمرض. أسبوعين في خطة التلات شهور، وشهر في السنوي، والأيام بتتزود في الآخر.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="shell closing-in">
+      <h2 data-en="First session free. Come in a t-shirt.">أول تمرين مجاني. تعالى بتيشيرت.</h2>
+      <a class="btn btn-bone" href="tel:01220000000" data-en="Call 0122 000 0000">اتصل <span dir="ltr" style="unicode-bidi:isolate">0122 000 0000</span></a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="shell foot-in">
+    <div>
+      <p class="foot-brand">حَديد</p>
+      <p class="foot-note" data-en="Design sample · fictional names, numbers and images. Photos are illustrative.">نموذج تصميم · أسماء وأرقام وصور خيالية. الصور توضيحية.</p>
+    </div>
+    <div class="foot-end">
+      <div class="lang" role="group" aria-label="اللغة">
+        <button type="button" data-lang="ar" aria-pressed="true">ع</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <p class="foot-note" data-en="© 2026 Hadeed Gym">© 2026 حَديد جيم</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+// حَديد — language toggle, sample form, one scroll gesture. No dependencies.
+(function () {
+    'use strict';
+
+    var titles = {
+        ar: 'حَديد — جيم الحي | نموذج تصميم',
+        en: 'Hadeed — neighbourhood gym | design sample'
+    };
+    var descriptions = {
+        ar: 'نموذج تصميم لموقع جيم في الحي. أسماء وأرقام وعناوين وصور خيالية.',
+        en: 'A design sample for a neighbourhood gym. Fictional names, numbers and images.'
+    };
+
+    var texts = [].slice.call(document.querySelectorAll('[data-en]')).map(function (el) {
+        return { el: el, ar: el.textContent };
+    });
+    var alts = [].slice.call(document.querySelectorAll('[data-en-alt]')).map(function (el) {
+        return { el: el, ar: el.getAttribute('alt') || '' };
+    });
+    var placeholders = [].slice.call(document.querySelectorAll('[data-en-placeholder]')).map(function (el) {
+        return { el: el, ar: el.getAttribute('placeholder') || '' };
+    });
+
+    function applyLang(lang) {
+        var arabic = lang !== 'en';
+        document.documentElement.lang = arabic ? 'ar' : 'en';
+        document.documentElement.dir = arabic ? 'rtl' : 'ltr';
+        document.title = titles[arabic ? 'ar' : 'en'];
+        var meta = document.querySelector('meta[name="description"]');
+        if (meta) meta.setAttribute('content', descriptions[arabic ? 'ar' : 'en']);
+        texts.forEach(function (entry) {
+            entry.el.textContent = arabic ? entry.ar : entry.el.getAttribute('data-en');
+        });
+        alts.forEach(function (entry) {
+            entry.el.setAttribute('alt', arabic ? entry.ar : entry.el.getAttribute('data-en-alt'));
+        });
+        placeholders.forEach(function (entry) {
+            entry.el.setAttribute('placeholder', arabic ? entry.ar : entry.el.getAttribute('data-en-placeholder'));
+        });
+        [].forEach.call(document.querySelectorAll('.lang button'), function (button) {
+            button.setAttribute('aria-pressed', String(button.getAttribute('data-lang') === (arabic ? 'ar' : 'en')));
+        });
+    }
+
+    [].forEach.call(document.querySelectorAll('.lang button'), function (button) {
+        button.addEventListener('click', function () {
+            applyLang(button.getAttribute('data-lang'));
+        });
+    });
+
+    var form = document.getElementById('join-form');
+    if (form) {
+        form.addEventListener('submit', function (event) {
+            event.preventDefault();
+            var note = document.getElementById('form-note');
+            if (note) note.hidden = false;
+        });
+    }
+
+    var targets = [].slice.call(document.querySelectorAll('.band, .bleed, .closing, .plan, .coach, .tt-row'));
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduce && 'IntersectionObserver' in window) {
+        targets.forEach(function (el) { el.classList.add('reveal'); });
+        var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('in');
+                    io.unobserve(entry.target);
+                }
+            });
+        }, { rootMargin: '0px 0px -8% 0px', threshold: 0.06 });
+        targets.forEach(function (el) { io.observe(el); });
+    }
+})();
+</script>
+</body>
+</html>
