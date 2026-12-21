@@ -357,11 +357,23 @@ html[lang='en'] .field input::placeholder { text-align: left; }
   .hero-top .brand-name { font-size: 21px; }
   .hero-tel { display: none; }
 }
+
+/* phone: one day per row, slots stacked, type kept */
+@media (max-width:700px){
+  .tt{margin-top:26px}
+  .tt-row{grid-template-columns:1fr;gap:11px;padding:19px 0;align-items:start}
+  .tt-day{font-size:19px;line-height:1.3}
+  .tt-slots{display:grid;grid-template-columns:1fr;gap:10px;justify-content:stretch}
+  .tt-slot{display:flex;align-items:baseline;justify-content:space-between;gap:16px;font-size:15px;line-height:1.45}
+  .tt-slot i{font-size:15px;min-width:62px;margin:0}
+  .tt-slot b{font-size:15px;text-align:end}
+  .tt-row-off .tt-slots{font-size:15px}
+}
 </style>
 </head>
 <body>
 
-<p class="sample-bar" data-en="Design sample · fictional names, numbers and images">نموذج تصميم · أسماء وأرقام وعناوين وصور خيالية</p>
+<p class="sample-bar" data-en="Design sample · names, numbers, reviews and images are illustrative, not a real business">نموذج تصميم · الأسماء والأرقام والتقييمات والصور توضيحية، وليست لشركة حقيقية</p>
 
 
 <main>
